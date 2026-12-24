@@ -10,6 +10,13 @@ url: "https://weberswords.github.io"
 # Build settings
 include:
   - .well-known
+# GitHub Pages builds with Jekyll 3, where this list replaces the defaults, so
+# the defaults this repo needs are listed too.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 theme: minima
 plugins:
   - jekyll-feed
