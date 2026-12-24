@@ -99,11 +99,20 @@ Currently, you can add captions. Filters and effects are on our roadmap for futu
 
 ## Troubleshooting
 
+### How do I report a bug?
+In the app, go to **Settings** > **Report a Bug**. If you see an error with a **Get Help** button, tap that instead.
+
+- Both send us your recent app logs, which can include your email address and device details. They don't include your videos, captions, or encryption keys. See [Bug Reports]({{ '/privacy/' | relative_url }}#bug-reports) in our Privacy Policy.
+- When your report uploads, you get a report number, like K7QX-2M4P. You can find it later in **Settings** > **Your Reports**.
+- If you're signed out or offline, the app opens an email to us with the logs instead.
+
+To tell us more, such as what you were doing when it happened, email {{ site.support_email }} and include your report number if you have one.
+
 ### The app is crashing
 1. Make sure you have the latest version
 2. Restart your iPhone
 3. Check available storage (Settings > General > iPhone Storage)
-4. If issues persist, contact support
+4. If it keeps happening, [report a bug](#how-do-i-report-a-bug)
 
 ### Videos won't play
 - Check your internet connection
@@ -133,13 +142,14 @@ Still need help? We're here for you!
 
 When contacting support, please include:
 - Your vlrb username
+- Your report number, if you have one
 - Device model and iOS version
 - Description of the issue
 - Screenshots if applicable
 
 ## Feature Requests
 
-We love hearing from our users! Send feature requests to feedback@vlrb.app or use the in-app feedback option in Settings.
+We love hearing from our users! Email feature requests to {{ site.support_email }}, or go to **Settings** > **Drop Us a Note** in the app.
 
 ---
 

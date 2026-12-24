@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy for vlrb
 
-*Last updated: November 2, 2026*
+*Last updated: December 24, 2026*
 
 ## Introduction
 
@@ -30,6 +30,7 @@ At vlrb ("we," "our," or "us"), we take your privacy seriously. This Privacy Pol
 **Communications**
 - Support requests and correspondence
 - Feedback and suggestions
+- Bug reports and the app logs sent with them (see [Bug Reports](#bug-reports))
 
 ### Information Collected Automatically
 
@@ -86,6 +87,12 @@ We do not sell, trade, or rent your personal information. We may share your info
 
 When you report someone, we store the report: your account ID, the reported person's account ID, the reason, your note if you add one, and for a video, which chat and message it's about. If you choose to include the video, your phone sends us a decrypted copy. This is the only time a video leaves end-to-end encryption, and only because someone in the chat chose to share it. Only the vlrb team can see reports and shared videos, and we use them only to review the report. The person you report isn't told who reported them. We keep reports and shared videos while we review them and act on them, and longer when the law requires it, such as for child safety reports. Reports may be kept after either account is closed, so we can keep people safe. See [Safety]({{ '/safety/' | relative_url }}).
 
+## Bug Reports
+
+When you tap **Report a Bug**, or **Get Help** on an error, the App sends us its recent logs, covering up to the last 30 minutes. The report is linked to your account. It can include your email address, account ID, device details and identifiers, chat and message IDs, video file names, and what you were doing in the App, which can include a friend's name. It doesn't include your videos, captions, or encryption keys.
+
+Only the vlrb team can read bug reports, and we use them to find and fix problems. We delete uploaded reports after 30 days, and backup copies are gone about a week later. If you're signed out or offline, or the upload doesn't work, the App offers to send the logs by email instead. Email to our support address, and the short summaries of new reports we send ourselves, aren't covered by the 30-day limit.
+
 ## Data Storage and Security
 
 - Videos are encrypted in transit and at rest
@@ -125,7 +132,8 @@ Each service has its own privacy policy governing the use of your information.
 - **Supporter/Storyteller accounts**: Videos expire based on your custom settings (up to 14 days for Supporter, up to 1 year for Storyteller)
 - **Account data**: Retained until you delete your account
 - **Deleted content**: Removed from our servers within 30 days
-- **Reports**: See [Reports](#reports)
+- **Reports about a person or video**: See [Reports](#reports)
+- **Bug reports**: Uploaded reports are deleted after 30 days, and backup copies about a week later. See [Bug Reports](#bug-reports)
 
 ## California Privacy Rights
 
